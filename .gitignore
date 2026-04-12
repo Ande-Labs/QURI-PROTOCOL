@@ -65,3 +65,6 @@ validate-nft-storage-key.sh
 # Documentation (local only, not for GitHub)
 /docs/
 .claude/
+
+# Node
+node_modules/
